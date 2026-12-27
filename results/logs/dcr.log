@@ -1,0 +1,31 @@
+[dcr] device=mps params=0.15M trainable=0.15M lr=0.001 args={'model': 'dcr', 'epochs': 25, 'batch_size': 128, 'lr': None, 'weight_decay': 0.0001, 'seed': 42, 'patience': 6, 'augment': True, 'no_pretrained': False, 'freeze': False, 'small_stem': False, 'concept_weight': 1.0, 'save': True, 'name': 'dcr'}
+epoch 01 lr=9.96e-04 train_loss=3.4560 train_acc=0.0432 val_loss=3.3231 val_acc=0.0432 val_f1=0.0035 val_concept_acc=0.9488
+epoch 02 lr=9.84e-04 train_loss=3.2708 train_acc=0.0432 val_loss=3.2233 val_acc=0.0432 val_f1=0.0035 val_concept_acc=0.9868
+epoch 03 lr=9.65e-04 train_loss=3.2183 train_acc=0.0472 val_loss=3.2002 val_acc=0.0471 val_f1=0.0037 val_concept_acc=0.9972
+epoch 04 lr=9.38e-04 train_loss=3.1984 train_acc=0.0471 val_loss=3.1847 val_acc=0.0471 val_f1=0.0037 val_concept_acc=0.9996
+epoch 05 lr=9.05e-04 train_loss=3.1894 train_acc=0.0471 val_loss=3.1971 val_acc=0.0471 val_f1=0.0037 val_concept_acc=0.9930
+epoch 06 lr=8.64e-04 train_loss=3.1848 train_acc=0.0471 val_loss=3.1785 val_acc=0.0471 val_f1=0.0037 val_concept_acc=1.0000
+epoch 07 lr=8.19e-04 train_loss=3.1815 train_acc=0.0471 val_loss=3.1778 val_acc=0.0471 val_f1=0.0037 val_concept_acc=1.0000
+epoch 08 lr=7.68e-04 train_loss=3.1801 train_acc=0.0471 val_loss=3.1773 val_acc=0.0471 val_f1=0.0037 val_concept_acc=1.0000
+epoch 09 lr=7.13e-04 train_loss=3.1797 train_acc=0.0471 val_loss=3.1765 val_acc=0.0471 val_f1=0.0037 val_concept_acc=1.0000
+early stop at epoch 9 (best val_acc=0.0471 @ 3)
+[dcr] TEST acc=0.0201 macro_f1=0.0016 concept_acc=0.9928 time=95.8s best_epoch=3
+saved checkpoint -> /Users/minh/Code/Research/sign_language/results/checkpoints/dcr.pt
+[dcr] device=mps params=0.15M trainable=0.15M lr=0.001 args={'model': 'dcr', 'epochs': 25, 'batch_size': 128, 'lr': None, 'weight_decay': 0.0001, 'seed': 42, 'patience': 6, 'augment': True, 'no_pretrained': False, 'freeze': False, 'small_stem': False, 'concept_weight': 1.0, 'save': True, 'name': 'dcr'}
+epoch 01 lr=9.96e-04 train_loss=3.3902 train_acc=0.0656 val_loss=3.0815 val_acc=0.1243 val_f1=0.0765 val_concept_acc=0.9363
+epoch 02 lr=9.84e-04 train_loss=2.6570 train_acc=0.3255 val_loss=2.1289 val_acc=0.5864 val_f1=0.4966 val_concept_acc=0.9606
+epoch 03 lr=9.65e-04 train_loss=1.7019 train_acc=0.7338 val_loss=1.2927 val_acc=0.8619 val_f1=0.8315 val_concept_acc=0.9553
+epoch 04 lr=9.38e-04 train_loss=1.0160 train_acc=0.8710 val_loss=0.7538 val_acc=0.8879 val_f1=0.8624 val_concept_acc=0.9764
+epoch 05 lr=9.05e-04 train_loss=0.6375 train_acc=0.9316 val_loss=0.4914 val_acc=0.9609 val_f1=0.9588 val_concept_acc=0.9625
+epoch 06 lr=8.64e-04 train_loss=0.3963 train_acc=0.9817 val_loss=0.2715 val_acc=0.9981 val_f1=0.9979 val_concept_acc=0.9791
+epoch 07 lr=8.19e-04 train_loss=0.2571 train_acc=0.9928 val_loss=0.2035 val_acc=0.9988 val_f1=0.9988 val_concept_acc=0.9737
+epoch 08 lr=7.68e-04 train_loss=0.1814 train_acc=0.9968 val_loss=0.1396 val_acc=1.0000 val_f1=1.0000 val_concept_acc=0.9765
+epoch 09 lr=7.13e-04 train_loss=0.1394 train_acc=0.9984 val_loss=0.1057 val_acc=0.9993 val_f1=0.9992 val_concept_acc=0.9863
+epoch 10 lr=6.55e-04 train_loss=0.1119 train_acc=0.9990 val_loss=0.0833 val_acc=1.0000 val_f1=1.0000 val_concept_acc=0.9914
+epoch 11 lr=5.94e-04 train_loss=0.0900 train_acc=0.9996 val_loss=0.0677 val_acc=1.0000 val_f1=1.0000 val_concept_acc=0.9910
+epoch 12 lr=5.31e-04 train_loss=0.0763 train_acc=0.9996 val_loss=0.0565 val_acc=1.0000 val_f1=1.0000 val_concept_acc=0.9930
+epoch 13 lr=4.69e-04 train_loss=0.0637 train_acc=0.9999 val_loss=0.0482 val_acc=1.0000 val_f1=1.0000 val_concept_acc=0.9940
+epoch 14 lr=4.06e-04 train_loss=0.0566 train_acc=0.9997 val_loss=0.0418 val_acc=1.0000 val_f1=1.0000 val_concept_acc=0.9966
+early stop at epoch 14 (best val_acc=1.0000 @ 8)
+[dcr] TEST acc=0.9999 macro_f1=0.9999 concept_acc=0.9779 time=101.3s best_epoch=8
+saved checkpoint -> /Users/minh/Code/Research/sign_language/results/checkpoints/dcr.pt

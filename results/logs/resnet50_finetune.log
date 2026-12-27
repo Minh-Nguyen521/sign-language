@@ -1,0 +1,1 @@
+[resnet50_finetune] device=mps params=23.56M trainable=23.56M lr=0.0001 args={'model': 'resnet50', 'epochs': 4, 'batch_size': 128, 'lr': None, 'weight_decay': 0.0001, 'seed': 42, 'patience': 3, 'augment': True, 'no_pretrained': False, 'freeze': False, 'small_stem': False, 'concept_weight': 1.0, 'save': True, 'name': 'resnet50_finetune'}

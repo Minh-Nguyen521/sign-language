@@ -1,0 +1,8 @@
+[smoke_dcr2] device=mps params=0.15M trainable=0.15M lr=0.001 args={'model': 'dcr', 'epochs': 6, 'batch_size': 128, 'lr': None, 'weight_decay': 0.0001, 'seed': 42, 'patience': 6, 'augment': True, 'no_pretrained': False, 'freeze': False, 'small_stem': False, 'concept_weight': 1.0, 'save': False, 'name': 'smoke_dcr2'}
+epoch 01 lr=9.33e-04 train_loss=3.3902 train_acc=0.0656 val_loss=3.0815 val_acc=0.1243 val_f1=0.0765 val_concept_acc=0.9363
+epoch 02 lr=7.50e-04 train_loss=2.6870 train_acc=0.3109 val_loss=2.1969 val_acc=0.5410 val_f1=0.4439 val_concept_acc=0.9611
+epoch 03 lr=5.00e-04 train_loss=1.8458 train_acc=0.6984 val_loss=1.5001 val_acc=0.8364 val_f1=0.7966 val_concept_acc=0.9570
+epoch 04 lr=2.50e-04 train_loss=1.3189 train_acc=0.8387 val_loss=1.1024 val_acc=0.8816 val_f1=0.8483 val_concept_acc=0.9742
+epoch 05 lr=6.70e-05 train_loss=1.0588 train_acc=0.8694 val_loss=0.9499 val_acc=0.8779 val_f1=0.8441 val_concept_acc=0.9584
+epoch 06 lr=0.00e+00 train_loss=0.9606 train_acc=0.8797 val_loss=0.8949 val_acc=0.8837 val_f1=0.8506 val_concept_acc=0.9682
+[smoke_dcr2] TEST acc=0.8303 macro_f1=0.8407 concept_acc=0.9664 time=42.9s best_epoch=6

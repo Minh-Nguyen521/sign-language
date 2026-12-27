@@ -1,0 +1,8 @@
+[resnet50_probe] device=mps params=23.56M trainable=0.05M lr=0.001 args={'model': 'resnet50', 'epochs': 5, 'batch_size': 128, 'lr': None, 'weight_decay': 0.0001, 'seed': 42, 'patience': 3, 'augment': True, 'no_pretrained': False, 'freeze': True, 'small_stem': False, 'concept_weight': 1.0, 'save': True, 'name': 'resnet50_probe'}
+epoch 01 lr=9.05e-04 train_loss=2.0246 train_acc=0.5704 val_loss=1.4042 val_acc=0.7374 val_f1=0.7258
+epoch 02 lr=6.55e-04 train_loss=1.1450 train_acc=0.7721 val_loss=1.0075 val_acc=0.8022 val_f1=0.7989
+epoch 03 lr=3.45e-04 train_loss=0.8826 train_acc=0.8250 val_loss=0.8482 val_acc=0.8330 val_f1=0.8317
+epoch 04 lr=9.55e-05 train_loss=0.7642 train_acc=0.8528 val_loss=0.7746 val_acc=0.8415 val_f1=0.8388
+epoch 05 lr=0.00e+00 train_loss=0.7268 train_acc=0.8606 val_loss=0.7694 val_acc=0.8510 val_f1=0.8499
+[resnet50_probe] TEST acc=0.7737 macro_f1=0.7670 time=1960.5s best_epoch=5
+saved checkpoint -> /Users/minh/Code/Research/sign_language/results/checkpoints/resnet50_probe.pt

@@ -1,0 +1,20 @@
+[cem] device=mps params=0.21M trainable=0.21M lr=0.001 args={'model': 'cem', 'epochs': 25, 'batch_size': 128, 'lr': None, 'weight_decay': 0.0001, 'seed': 42, 'patience': 6, 'augment': True, 'no_pretrained': False, 'freeze': False, 'small_stem': False, 'concept_weight': 1.0, 'save': True, 'name': 'cem'}
+epoch 01 lr=9.96e-04 train_loss=2.7058 train_acc=0.2425 val_loss=1.6025 val_acc=0.4854 val_f1=0.4578 val_concept_acc=0.8985
+epoch 02 lr=9.84e-04 train_loss=1.0798 train_acc=0.6634 val_loss=0.8857 val_acc=0.7211 val_f1=0.6983 val_concept_acc=0.9128
+epoch 03 lr=9.65e-04 train_loss=0.6305 train_acc=0.8348 val_loss=0.7176 val_acc=0.8022 val_f1=0.7800 val_concept_acc=0.9109
+epoch 04 lr=9.38e-04 train_loss=0.4046 train_acc=0.9220 val_loss=0.3008 val_acc=0.9680 val_f1=0.9674 val_concept_acc=0.9316
+epoch 05 lr=9.05e-04 train_loss=0.2977 train_acc=0.9576 val_loss=0.2179 val_acc=0.9769 val_f1=0.9770 val_concept_acc=0.9351
+epoch 06 lr=8.64e-04 train_loss=0.2287 train_acc=0.9755 val_loss=0.1429 val_acc=0.9971 val_f1=0.9970 val_concept_acc=0.9472
+epoch 07 lr=8.19e-04 train_loss=0.1980 train_acc=0.9811 val_loss=0.1528 val_acc=0.9930 val_f1=0.9930 val_concept_acc=0.9512
+epoch 08 lr=7.68e-04 train_loss=0.1790 train_acc=0.9837 val_loss=0.1216 val_acc=0.9978 val_f1=0.9978 val_concept_acc=0.9513
+epoch 09 lr=7.13e-04 train_loss=0.1493 train_acc=0.9892 val_loss=0.1058 val_acc=0.9990 val_f1=0.9990 val_concept_acc=0.9576
+epoch 10 lr=6.55e-04 train_loss=0.1404 train_acc=0.9898 val_loss=0.0892 val_acc=1.0000 val_f1=1.0000 val_concept_acc=0.9674
+epoch 11 lr=5.94e-04 train_loss=0.1241 train_acc=0.9916 val_loss=0.0950 val_acc=0.9971 val_f1=0.9969 val_concept_acc=0.9686
+epoch 12 lr=5.31e-04 train_loss=0.1126 train_acc=0.9939 val_loss=0.0765 val_acc=1.0000 val_f1=1.0000 val_concept_acc=0.9728
+epoch 13 lr=4.69e-04 train_loss=0.1055 train_acc=0.9940 val_loss=0.0710 val_acc=1.0000 val_f1=1.0000 val_concept_acc=0.9749
+epoch 14 lr=4.06e-04 train_loss=0.0956 train_acc=0.9953 val_loss=0.0651 val_acc=0.9995 val_f1=0.9995 val_concept_acc=0.9776
+epoch 15 lr=3.45e-04 train_loss=0.0927 train_acc=0.9949 val_loss=0.0631 val_acc=1.0000 val_f1=1.0000 val_concept_acc=0.9767
+epoch 16 lr=2.87e-04 train_loss=0.0907 train_acc=0.9950 val_loss=0.0562 val_acc=1.0000 val_f1=1.0000 val_concept_acc=0.9840
+early stop at epoch 16 (best val_acc=1.0000 @ 10)
+[cem] TEST acc=0.9985 macro_f1=0.9985 concept_acc=0.9584 time=143.5s best_epoch=10
+saved checkpoint -> /Users/minh/Code/Research/sign_language/results/checkpoints/cem.pt

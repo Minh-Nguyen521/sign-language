@@ -1,0 +1,172 @@
+{
+  "name": "dcr",
+  "model": "dcr",
+  "test_acc": 0.9998605688789738,
+  "test_macro_f1": 0.9998923822560304,
+  "per_class": {
+    "A": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 331
+    },
+    "B": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 432
+    },
+    "C": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 310
+    },
+    "D": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 245
+    },
+    "E": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 498
+    },
+    "F": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 247
+    },
+    "G": {
+      "precision": 0.997134670487106,
+      "recall": 1.0,
+      "f1": 0.9985652797704447,
+      "support": 348
+    },
+    "H": {
+      "precision": 1.0,
+      "recall": 0.9977064220183486,
+      "f1": 0.9988518943742825,
+      "support": 436
+    },
+    "I": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 288
+    },
+    "K": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 331
+    },
+    "L": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 209
+    },
+    "M": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 394
+    },
+    "N": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 291
+    },
+    "O": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 246
+    },
+    "P": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 347
+    },
+    "Q": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 164
+    },
+    "R": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 144
+    },
+    "S": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 246
+    },
+    "T": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 248
+    },
+    "U": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 266
+    },
+    "V": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 346
+    },
+    "W": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 206
+    },
+    "X": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 267
+    },
+    "Y": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 332
+    }
+  },
+  "classification_report": "              precision    recall  f1-score   support\n\n           A     1.0000    1.0000    1.0000       331\n           B     1.0000    1.0000    1.0000       432\n           C     1.0000    1.0000    1.0000       310\n           D     1.0000    1.0000    1.0000       245\n           E     1.0000    1.0000    1.0000       498\n           F     1.0000    1.0000    1.0000       247\n           G     0.9971    1.0000    0.9986       348\n           H     1.0000    0.9977    0.9989       436\n           I     1.0000    1.0000    1.0000       288\n           K     1.0000    1.0000    1.0000       331\n           L     1.0000    1.0000    1.0000       209\n           M     1.0000    1.0000    1.0000       394\n           N     1.0000    1.0000    1.0000       291\n           O     1.0000    1.0000    1.0000       246\n           P     1.0000    1.0000    1.0000       347\n           Q     1.0000    1.0000    1.0000       164\n           R     1.0000    1.0000    1.0000       144\n           S     1.0000    1.0000    1.0000       246\n           T     1.0000    1.0000    1.0000       248\n           U     1.0000    1.0000    1.0000       266\n           V     1.0000    1.0000    1.0000       346\n           W     1.0000    1.0000    1.0000       206\n           X     1.0000    1.0000    1.0000       267\n           Y     1.0000    1.0000    1.0000       332\n\n    accuracy                         0.9999      7172\n   macro avg     0.9999    0.9999    0.9999      7172\nweighted avg     0.9999    0.9999    0.9999      7172\n",
+  "concept_acc": 0.9779088817624094,
+  "per_concept_acc": {
+    "thumb_ext": 0.9680702732849972,
+    "index_ext": 0.9647239263803681,
+    "middle_ext": 0.9997211377579476,
+    "ring_ext": 0.9612381483547128,
+    "pinky_ext": 0.8901282766313441,
+    "thumb_across": 0.9881483547127718,
+    "fingers_spread": 0.8837144450641383,
+    "thumb_index_touch": 0.9983268265476855,
+    "thumb_middle_touch": 0.9983268265476855,
+    "thumb_under_two": 1.0,
+    "thumb_under_three": 0.9997211377579476,
+    "hooked_index": 1.0,
+    "fingers_crossed": 1.0,
+    "palm_down": 1.0,
+    "thumb_under_index": 0.9944227551589515,
+    "thumb_pinky_touch": 1.0
+  }
+}

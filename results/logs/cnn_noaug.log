@@ -1,0 +1,14 @@
+[cnn_noaug] device=mps params=0.14M trainable=0.14M lr=0.001 args={'model': 'cnn', 'epochs': 25, 'batch_size': 128, 'lr': None, 'weight_decay': 0.0001, 'seed': 42, 'patience': 6, 'augment': False, 'no_pretrained': False, 'freeze': False, 'small_stem': False, 'concept_weight': 1.0, 'save': True, 'name': 'cnn_noaug'}
+epoch 01 lr=9.96e-04 train_loss=1.5220 train_acc=0.6312 val_loss=0.5369 val_acc=0.9197 val_f1=0.9165
+epoch 02 lr=9.84e-04 train_loss=0.2467 train_acc=0.9797 val_loss=0.1185 val_acc=0.9915 val_f1=0.9912
+epoch 03 lr=9.65e-04 train_loss=0.0590 train_acc=0.9982 val_loss=0.0325 val_acc=0.9983 val_f1=0.9983
+epoch 04 lr=9.38e-04 train_loss=0.0254 train_acc=0.9995 val_loss=0.0085 val_acc=1.0000 val_f1=1.0000
+epoch 05 lr=9.05e-04 train_loss=0.0144 train_acc=0.9997 val_loss=0.0041 val_acc=1.0000 val_f1=1.0000
+epoch 06 lr=8.64e-04 train_loss=0.0100 train_acc=0.9998 val_loss=0.0020 val_acc=1.0000 val_f1=1.0000
+epoch 07 lr=8.19e-04 train_loss=0.0093 train_acc=0.9997 val_loss=0.0046 val_acc=1.0000 val_f1=1.0000
+epoch 08 lr=7.68e-04 train_loss=0.0047 train_acc=1.0000 val_loss=0.0008 val_acc=1.0000 val_f1=1.0000
+epoch 09 lr=7.13e-04 train_loss=0.0038 train_acc=0.9999 val_loss=0.0012 val_acc=1.0000 val_f1=1.0000
+epoch 10 lr=6.55e-04 train_loss=0.0031 train_acc=1.0000 val_loss=0.0003 val_acc=1.0000 val_f1=1.0000
+early stop at epoch 10 (best val_acc=1.0000 @ 4)
+[cnn_noaug] TEST acc=0.9955 macro_f1=0.9959 time=66.8s best_epoch=4
+saved checkpoint -> /Users/minh/Code/Research/sign_language/results/checkpoints/cnn_noaug.pt

@@ -1,0 +1,15 @@
+[cnn_baseline] device=mps params=0.14M trainable=0.14M lr=0.001 args={'model': 'cnn', 'epochs': 25, 'batch_size': 128, 'lr': None, 'weight_decay': 0.0001, 'seed': 42, 'patience': 6, 'augment': True, 'no_pretrained': False, 'freeze': False, 'small_stem': False, 'concept_weight': 1.0, 'save': True, 'name': 'cnn_baseline'}
+epoch 01 lr=9.96e-04 train_loss=1.7561 train_acc=0.5362 val_loss=0.6729 val_acc=0.8801 val_f1=0.8752
+epoch 02 lr=9.84e-04 train_loss=0.4269 train_acc=0.9322 val_loss=0.1839 val_acc=0.9721 val_f1=0.9712
+epoch 03 lr=9.65e-04 train_loss=0.1371 train_acc=0.9870 val_loss=0.0675 val_acc=0.9879 val_f1=0.9878
+epoch 04 lr=9.38e-04 train_loss=0.0662 train_acc=0.9940 val_loss=0.0381 val_acc=0.9920 val_f1=0.9918
+epoch 05 lr=9.05e-04 train_loss=0.0357 train_acc=0.9976 val_loss=0.0087 val_acc=1.0000 val_f1=1.0000
+epoch 06 lr=8.64e-04 train_loss=0.0263 train_acc=0.9984 val_loss=0.0247 val_acc=0.9976 val_f1=0.9975
+epoch 07 lr=8.19e-04 train_loss=0.0190 train_acc=0.9985 val_loss=0.0025 val_acc=1.0000 val_f1=1.0000
+epoch 08 lr=7.68e-04 train_loss=0.0153 train_acc=0.9991 val_loss=0.0039 val_acc=1.0000 val_f1=1.0000
+epoch 09 lr=7.13e-04 train_loss=0.0124 train_acc=0.9986 val_loss=0.0016 val_acc=1.0000 val_f1=1.0000
+epoch 10 lr=6.55e-04 train_loss=0.0084 train_acc=0.9995 val_loss=0.0018 val_acc=1.0000 val_f1=1.0000
+epoch 11 lr=5.94e-04 train_loss=0.0100 train_acc=0.9992 val_loss=0.0007 val_acc=1.0000 val_f1=1.0000
+early stop at epoch 11 (best val_acc=1.0000 @ 5)
+[cnn_baseline] TEST acc=0.9961 macro_f1=0.9953 time=77.2s best_epoch=5
+saved checkpoint -> /Users/minh/Code/Research/sign_language/results/checkpoints/cnn_baseline.pt

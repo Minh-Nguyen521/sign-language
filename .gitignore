@@ -1,0 +1,8 @@
+data/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+results/checkpoints/
+wlasl/videos/
+wlasl/keypoints/
+wlasl/meta/*.zip

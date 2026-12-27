@@ -1,0 +1,17 @@
+[cbm] device=mps params=0.14M trainable=0.14M lr=0.001 args={'model': 'cbm', 'epochs': 25, 'batch_size': 128, 'lr': None, 'weight_decay': 0.0001, 'seed': 42, 'patience': 6, 'augment': True, 'no_pretrained': False, 'freeze': False, 'small_stem': False, 'concept_weight': 1.0, 'save': True, 'name': 'cbm'}
+epoch 01 lr=9.96e-04 train_loss=3.3649 train_acc=0.1581 val_loss=3.0220 val_acc=0.3039 val_f1=0.2056 val_concept_acc=0.8802
+epoch 02 lr=9.84e-04 train_loss=2.6077 train_acc=0.5084 val_loss=2.2363 val_acc=0.5876 val_f1=0.5026 val_concept_acc=0.8377
+epoch 03 lr=9.65e-04 train_loss=1.9163 train_acc=0.7640 val_loss=1.7121 val_acc=0.8121 val_f1=0.7929 val_concept_acc=0.8518
+epoch 04 lr=9.38e-04 train_loss=1.4593 train_acc=0.8897 val_loss=1.3058 val_acc=0.9335 val_f1=0.9272 val_concept_acc=0.8348
+epoch 05 lr=9.05e-04 train_loss=1.1445 train_acc=0.9576 val_loss=1.0808 val_acc=0.9752 val_f1=0.9756 val_concept_acc=0.8549
+epoch 06 lr=8.64e-04 train_loss=0.9307 train_acc=0.9887 val_loss=0.8276 val_acc=0.9964 val_f1=0.9964 val_concept_acc=0.8441
+epoch 07 lr=8.19e-04 train_loss=0.7742 train_acc=0.9973 val_loss=0.6849 val_acc=1.0000 val_f1=1.0000 val_concept_acc=0.8449
+epoch 08 lr=7.68e-04 train_loss=0.6596 train_acc=0.9990 val_loss=0.5954 val_acc=1.0000 val_f1=1.0000 val_concept_acc=0.8555
+epoch 09 lr=7.13e-04 train_loss=0.5758 train_acc=0.9994 val_loss=0.5212 val_acc=1.0000 val_f1=1.0000 val_concept_acc=0.8545
+epoch 10 lr=6.55e-04 train_loss=0.5106 train_acc=0.9998 val_loss=0.4705 val_acc=1.0000 val_f1=1.0000 val_concept_acc=0.8556
+epoch 11 lr=5.94e-04 train_loss=0.4601 train_acc=0.9997 val_loss=0.4266 val_acc=1.0000 val_f1=1.0000 val_concept_acc=0.8628
+epoch 12 lr=5.31e-04 train_loss=0.4240 train_acc=0.9994 val_loss=0.3916 val_acc=1.0000 val_f1=1.0000 val_concept_acc=0.8633
+epoch 13 lr=4.69e-04 train_loss=0.3915 train_acc=0.9999 val_loss=0.3641 val_acc=1.0000 val_f1=1.0000 val_concept_acc=0.8704
+early stop at epoch 13 (best val_acc=1.0000 @ 7)
+[cbm] TEST acc=0.9989 macro_f1=0.9988 concept_acc=0.8420 time=108.5s best_epoch=7
+saved checkpoint -> /Users/minh/Code/Research/sign_language/results/checkpoints/cbm.pt

@@ -1,0 +1,15 @@
+name,model,seed,params_m,trainable_m,augment,freeze,small_stem,pretrained,best_epoch,val_acc,test_acc,test_macro_f1,test_concept_acc,time_s
+smoke_cnn,cnn,42,0.143,0.143,False,False,False,True,2,0.9803,0.9366,0.9386,,14.8
+smoke_cbm,cbm,42,0.142,0.142,False,False,False,True,1,0.3847,0.3249,0.2394,0.8705,6.3
+smoke_vit,vit_small,42,0.807,0.807,False,False,False,True,1,0.4951,0.4233,0.389,,14.7
+smoke_resnet,resnet50,42,23.557,0.049,False,True,False,True,1,0.8648,0.7483,0.7441,,257.0
+cnn_baseline,cnn,42,0.143,0.143,True,False,False,True,5,1.0,0.9961,0.9953,,77.2
+cnn_noaug,cnn,42,0.143,0.143,False,False,False,True,4,1.0,0.9955,0.9959,,66.8
+vit_small,vit_small,42,0.807,0.807,True,False,False,True,25,0.9993,0.959,0.9541,,519.5
+cbm,cbm,42,0.142,0.142,True,False,False,True,7,1.0,0.9989,0.9988,0.842,108.5
+cem,cem,42,0.211,0.211,True,False,False,True,10,1.0,0.9985,0.9985,0.9584,143.5
+dcr,dcr,42,0.145,0.145,True,False,False,True,3,0.0471,0.0201,0.0016,0.9928,95.8
+smoke_dcr2,dcr,42,0.145,0.145,True,False,False,True,6,0.8837,0.8303,0.8407,0.9664,42.9
+dcr,dcr,42,0.145,0.145,True,False,False,True,8,1.0,0.9999,0.9999,0.9779,101.3
+resnet50_probe,resnet50,42,23.557,0.049,True,True,False,True,5,0.851,0.7737,0.767,,1960.5
+resnet50_smallstem,resnet50,42,23.55,23.55,True,False,True,True,5,1.0,0.9922,0.9917,,1029.2
