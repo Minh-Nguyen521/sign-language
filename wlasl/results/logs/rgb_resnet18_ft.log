@@ -1,0 +1,23 @@
+[rgb_resnet18_ft] device=mps train=748 val=165 test=100 args={'epochs': 20, 'batch_size': 8, 'lr': 0.0002, 'weight_decay': 0.0001, 'num_frames': 8, 'patience': 8, 'seed': 42, 'no_augment': False, 'name': 'rgb_resnet18_ft'}
+epoch 01 train_loss=5.2321 val_loss=4.9591 val_top1=0.0121 val_top5=0.0303 val_class_top1=0.0169
+epoch 02 train_loss=4.7917 val_loss=4.7608 val_top1=0.0182 val_top5=0.0606 val_class_top1=0.0206
+epoch 03 train_loss=4.6232 val_loss=4.8204 val_top1=0.0242 val_top5=0.0788 val_class_top1=0.0281
+epoch 04 train_loss=4.4426 val_loss=4.4872 val_top1=0.0485 val_top5=0.1455 val_class_top1=0.0468
+epoch 05 train_loss=4.1583 val_loss=4.4515 val_top1=0.0788 val_top5=0.1879 val_class_top1=0.0787
+epoch 06 train_loss=3.8528 val_loss=4.1970 val_top1=0.0970 val_top5=0.2121 val_class_top1=0.0787
+epoch 07 train_loss=3.5120 val_loss=4.1006 val_top1=0.1152 val_top5=0.3030 val_class_top1=0.1039
+epoch 08 train_loss=3.1896 val_loss=4.1099 val_top1=0.1455 val_top5=0.3394 val_class_top1=0.1348
+epoch 09 train_loss=2.9201 val_loss=3.9199 val_top1=0.1273 val_top5=0.3697 val_class_top1=0.1245
+epoch 10 train_loss=2.6873 val_loss=3.7399 val_top1=0.2000 val_top5=0.3818 val_class_top1=0.1938
+epoch 11 train_loss=2.4428 val_loss=3.7504 val_top1=0.1758 val_top5=0.4182 val_class_top1=0.1648
+epoch 12 train_loss=2.1434 val_loss=3.7081 val_top1=0.1818 val_top5=0.4485 val_class_top1=0.1713
+epoch 13 train_loss=2.0003 val_loss=3.8151 val_top1=0.2000 val_top5=0.3939 val_class_top1=0.1957
+epoch 14 train_loss=1.8440 val_loss=3.7354 val_top1=0.2000 val_top5=0.4424 val_class_top1=0.1882
+epoch 15 train_loss=1.7124 val_loss=3.6707 val_top1=0.2424 val_top5=0.4545 val_class_top1=0.2257
+epoch 16 train_loss=1.5654 val_loss=3.6038 val_top1=0.2848 val_top5=0.4545 val_class_top1=0.2650
+epoch 17 train_loss=1.5199 val_loss=3.6003 val_top1=0.2424 val_top5=0.4606 val_class_top1=0.2331
+epoch 18 train_loss=1.4818 val_loss=3.5687 val_top1=0.2788 val_top5=0.4606 val_class_top1=0.2706
+epoch 19 train_loss=1.4667 val_loss=3.5637 val_top1=0.2606 val_top5=0.4545 val_class_top1=0.2669
+epoch 20 train_loss=1.4385 val_loss=3.6151 val_top1=0.2545 val_top5=0.4364 val_class_top1=0.2612
+[rgb_resnet18_ft] TEST top1=0.1700 top5=0.3900 class_top1=0.1644 time=630.3s best_epoch=16
+saved -> /Users/minh/Code/Research/sign_language/wlasl/results/checkpoints/rgb_resnet18_ft.pt

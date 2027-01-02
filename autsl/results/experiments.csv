@@ -1,0 +1,2 @@
+name,dataset,modality,split,num_classes,batch_size,epochs,best_epoch,val_top1,test_top1,test_top5,test_class_top1,train_n,val_n,test_n,minutes,params_m
+autsl_rgb_probe,AUTSL,RGB_frozen_resnet18_features,official_signer_independent,226,16,40,19,0.0491,0.0206,0.0807,0.0208,28142,4418,3742,11.0,0.369

@@ -1,0 +1,32 @@
+[autsl_rgb_probe] params=0.37M args={'epochs': 40, 'batch_size': 16, 'lr': 0.001, 'weight_decay': 0.01, 'dim': 128, 'depth': 2, 'dropout': 0.2, 'patience': 10, 'seed': 42, 'no_augment': False, 'name': 'autsl_rgb_probe'}
+epoch 01 train_loss=5.4880 val_loss=5.4323 val_top1=0.0043 val_top5=0.0224 val_class_top1=0.0044
+epoch 02 train_loss=5.4328 val_loss=5.4223 val_top1=0.0045 val_top5=0.0251 val_class_top1=0.0044
+epoch 03 train_loss=5.2537 val_loss=5.1829 val_top1=0.0072 val_top5=0.0414 val_class_top1=0.0071
+epoch 04 train_loss=5.0535 val_loss=5.2106 val_top1=0.0113 val_top5=0.0491 val_class_top1=0.0111
+epoch 05 train_loss=4.8781 val_loss=5.1826 val_top1=0.0217 val_top5=0.0890 val_class_top1=0.0216
+epoch 06 train_loss=4.6295 val_loss=5.1838 val_top1=0.0215 val_top5=0.1030 val_class_top1=0.0213
+epoch 07 train_loss=4.3797 val_loss=5.4336 val_top1=0.0299 val_top5=0.1093 val_class_top1=0.0299
+epoch 08 train_loss=4.2029 val_loss=5.5260 val_top1=0.0337 val_top5=0.1320 val_class_top1=0.0338
+epoch 09 train_loss=4.0672 val_loss=5.5920 val_top1=0.0351 val_top5=0.1388 val_class_top1=0.0346
+epoch 10 train_loss=3.9497 val_loss=5.5689 val_top1=0.0464 val_top5=0.1471 val_class_top1=0.0464
+epoch 11 train_loss=3.8462 val_loss=5.6045 val_top1=0.0484 val_top5=0.1593 val_class_top1=0.0481
+epoch 12 train_loss=3.7456 val_loss=5.9003 val_top1=0.0403 val_top5=0.1347 val_class_top1=0.0401
+epoch 13 train_loss=3.6413 val_loss=5.8180 val_top1=0.0444 val_top5=0.1517 val_class_top1=0.0443
+epoch 14 train_loss=3.5487 val_loss=5.8733 val_top1=0.0435 val_top5=0.1485 val_class_top1=0.0434
+epoch 15 train_loss=3.4555 val_loss=6.0215 val_top1=0.0441 val_top5=0.1451 val_class_top1=0.0440
+epoch 16 train_loss=3.3670 val_loss=6.1557 val_top1=0.0462 val_top5=0.1471 val_class_top1=0.0461
+epoch 17 train_loss=3.2798 val_loss=6.2205 val_top1=0.0453 val_top5=0.1501 val_class_top1=0.0454
+epoch 18 train_loss=3.2039 val_loss=6.3036 val_top1=0.0446 val_top5=0.1455 val_class_top1=0.0445
+epoch 19 train_loss=3.1491 val_loss=6.2141 val_top1=0.0491 val_top5=0.1614 val_class_top1=0.0491
+epoch 20 train_loss=3.0785 val_loss=6.3925 val_top1=0.0416 val_top5=0.1478 val_class_top1=0.0414
+epoch 21 train_loss=3.0117 val_loss=6.3907 val_top1=0.0410 val_top5=0.1578 val_class_top1=0.0409
+epoch 22 train_loss=2.9611 val_loss=6.4931 val_top1=0.0432 val_top5=0.1535 val_class_top1=0.0431
+epoch 23 train_loss=2.9036 val_loss=6.4879 val_top1=0.0459 val_top5=0.1578 val_class_top1=0.0459
+epoch 24 train_loss=2.8568 val_loss=6.4763 val_top1=0.0444 val_top5=0.1618 val_class_top1=0.0445
+epoch 25 train_loss=2.8130 val_loss=6.5776 val_top1=0.0394 val_top5=0.1485 val_class_top1=0.0392
+epoch 26 train_loss=2.7588 val_loss=6.4974 val_top1=0.0437 val_top5=0.1562 val_class_top1=0.0436
+epoch 27 train_loss=2.7279 val_loss=6.5453 val_top1=0.0426 val_top5=0.1535 val_class_top1=0.0425
+epoch 28 train_loss=2.6866 val_loss=6.5758 val_top1=0.0421 val_top5=0.1616 val_class_top1=0.0422
+epoch 29 train_loss=2.6548 val_loss=6.5657 val_top1=0.0435 val_top5=0.1589 val_class_top1=0.0435
+early stop at epoch 29 (best val_top1=0.0491 @ 19)
+[autsl_rgb_probe] TEST top1=0.0206 top5=0.0807 class_top1=0.0208 loss=7.3322 time=11.0min best_epoch=19

@@ -1,0 +1,198 @@
+{
+  "n": 1013,
+  "n_concepts": 22,
+  "train": 748,
+  "val": 165,
+  "test": 100,
+  "per_concept": {
+    "thumb_ext": {
+      "prevalence": 0.926,
+      "std": 0.262,
+      "mi_bits": 0.0937,
+      "constant": false
+    },
+    "index_ext": {
+      "prevalence": 0.688,
+      "std": 0.463,
+      "mi_bits": 0.3086,
+      "constant": false
+    },
+    "middle_ext": {
+      "prevalence": 0.528,
+      "std": 0.499,
+      "mi_bits": 0.3653,
+      "constant": false
+    },
+    "ring_ext": {
+      "prevalence": 0.487,
+      "std": 0.5,
+      "mi_bits": 0.404,
+      "constant": false
+    },
+    "pinky_ext": {
+      "prevalence": 0.563,
+      "std": 0.496,
+      "mi_bits": 0.371,
+      "constant": false
+    },
+    "thumb_index_touch": {
+      "prevalence": 0.173,
+      "std": 0.378,
+      "mi_bits": 0.1845,
+      "constant": false
+    },
+    "fingers_spread": {
+      "prevalence": 0.688,
+      "std": 0.463,
+      "mi_bits": 0.2448,
+      "constant": false
+    },
+    "open_palm": {
+      "prevalence": 0.477,
+      "std": 0.499,
+      "mi_bits": 0.3984,
+      "constant": false
+    },
+    "fist": {
+      "prevalence": 0.175,
+      "std": 0.38,
+      "mi_bits": 0.2412,
+      "constant": false
+    },
+    "two_hands": {
+      "prevalence": 0.476,
+      "std": 0.499,
+      "mi_bits": 0.4221,
+      "constant": false
+    },
+    "hands_close": {
+      "prevalence": 0.168,
+      "std": 0.374,
+      "mi_bits": 0.2383,
+      "constant": false
+    },
+    "loc_head": {
+      "prevalence": 0.162,
+      "std": 0.368,
+      "mi_bits": 0.2135,
+      "constant": false
+    },
+    "loc_chest": {
+      "prevalence": 0.691,
+      "std": 0.462,
+      "mi_bits": 0.1434,
+      "constant": false
+    },
+    "loc_low": {
+      "prevalence": 0.146,
+      "std": 0.353,
+      "mi_bits": 0.1504,
+      "constant": false
+    },
+    "loc_x_neg": {
+      "prevalence": 0.386,
+      "std": 0.487,
+      "mi_bits": 0.1989,
+      "constant": false
+    },
+    "loc_x_center": {
+      "prevalence": 0.537,
+      "std": 0.499,
+      "mi_bits": 0.1891,
+      "constant": false
+    },
+    "loc_x_pos": {
+      "prevalence": 0.076,
+      "std": 0.265,
+      "mi_bits": 0.0739,
+      "constant": false
+    },
+    "move_up": {
+      "prevalence": 0.262,
+      "std": 0.44,
+      "mi_bits": 0.0781,
+      "constant": false
+    },
+    "move_down": {
+      "prevalence": 0.558,
+      "std": 0.497,
+      "mi_bits": 0.0946,
+      "constant": false
+    },
+    "move_left": {
+      "prevalence": 0.263,
+      "std": 0.44,
+      "mi_bits": 0.1125,
+      "constant": false
+    },
+    "move_right": {
+      "prevalence": 0.309,
+      "std": 0.462,
+      "mi_bits": 0.0961,
+      "constant": false
+    },
+    "move_repeat": {
+      "prevalence": 0.53,
+      "std": 0.499,
+      "mi_bits": 0.1269,
+      "constant": false
+    }
+  },
+  "constant_concepts": [],
+  "mean_mi_bits": 0.2159,
+  "class_pattern_purity": 0.155,
+  "min_prototype_distance": 0.519,
+  "median_prototype_distance": 1.789,
+  "identical_prototype_pairs": 0,
+  "mean_abs_correlation": 0.123,
+  "pca_dims_90": 13,
+  "pca_dims_95": 15,
+  "probes": {
+    "logreg": {
+      "val_top1": 0.2,
+      "val_top5": 0.491,
+      "test_top1": 0.16,
+      "test_top5": 0.45
+    },
+    "knn5": {
+      "val_top1": 0.109,
+      "val_top5": 0.339,
+      "test_top1": 0.17,
+      "test_top5": 0.42
+    },
+    "extratrees": {
+      "val_top1": 0.182,
+      "val_top5": 0.376,
+      "test_top1": 0.23,
+      "test_top5": 0.49
+    }
+  },
+  "oracle_probe": {
+    "model": "extratrees",
+    "test_top1": 0.23,
+    "ci95": [
+      0.15,
+      0.31
+    ],
+    "perm_p_value": 0.0,
+    "chance": 0.01
+  },
+  "split_half_stability": 0.76,
+  "checks": {
+    "constant_concepts <= 3": true,
+    "mean_mi_bits >= 0.05": true,
+    "class_pattern_purity >= 0.35": false,
+    "identical_prototype_pairs == 0": true,
+    "probe_test_top1 >= 0.25": false,
+    "split_half_stability >= 0.75": true
+  },
+  "best_probe_test_top1": 0.23,
+  "verdict": "WARN",
+  "decision": {
+    "decision": "AUXILIARY_ONLY",
+    "reason": "Oracle ceiling 0.230 is below baseline 0.510 (ratio 0.45). A pure concept bottleneck cannot reach baseline; use concepts only as auxiliary/dual-branch signal.",
+    "oracle_ceiling": 0.23,
+    "baseline_top1": 0.51,
+    "oracle_to_baseline_ratio": 0.451
+  }
+}

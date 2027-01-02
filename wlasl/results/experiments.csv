@@ -1,0 +1,5 @@
+name,model,params_m,seed,augment,best_epoch,val_top1,test_top1,test_top5,test_class_top1,train_n,val_n,test_n,time_s
+bilstm,bilstm,0.731,42,True,62,0.3576,0.33,0.72,0.3426,748,165,100,128.9
+tcn,tcn,0.43,42,True,49,0.5697,0.55,0.81,0.5579,748,165,100,106.7
+spoter,spoter,0.572,42,True,64,0.5152,0.51,0.88,0.537,748,165,100,58.6
+rgb_resnet18_ft,rgb_resnet18_ft,11.279,42,True,16,0.2848,0.17,0.39,0.1644,748,165,100,630.3

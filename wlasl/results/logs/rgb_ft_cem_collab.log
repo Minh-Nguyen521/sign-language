@@ -1,0 +1,26 @@
+[rgb_ft_cem_collab] params=0.55M args={'variant': 'cem', 'in_dim': 512, 'features_dir': 'features_ft', 'collab': True, 'epochs': 80, 'batch_size': 32, 'lr': 0.001, 'weight_decay': 0.01, 'concept_weight': 1.0, 'seed': 42, 'patience': 15, 'no_augment': False, 'name': 'rgb_ft_cem_collab'}
+epoch 01 train_loss=5.3062 val_loss=4.9680 val_top1=0.0424 val_top5=0.1455 val_class_top1=0.0393 val_concept_acc=0.6708
+epoch 02 train_loss=4.3858 val_loss=4.4879 val_top1=0.1212 val_top5=0.3273 val_class_top1=0.1236 val_concept_acc=0.6945
+epoch 03 train_loss=3.6245 val_loss=4.2475 val_top1=0.1515 val_top5=0.3758 val_class_top1=0.1517 val_concept_acc=0.7132
+epoch 04 train_loss=3.0372 val_loss=4.1168 val_top1=0.2364 val_top5=0.4303 val_class_top1=0.2163 val_concept_acc=0.7207
+epoch 05 train_loss=2.6267 val_loss=4.1015 val_top1=0.2545 val_top5=0.4424 val_class_top1=0.2350 val_concept_acc=0.7204
+epoch 06 train_loss=2.2852 val_loss=4.0089 val_top1=0.2424 val_top5=0.4303 val_class_top1=0.2247 val_concept_acc=0.7231
+epoch 07 train_loss=2.0342 val_loss=4.0004 val_top1=0.2909 val_top5=0.4485 val_class_top1=0.2725 val_concept_acc=0.7281
+epoch 08 train_loss=1.8626 val_loss=4.0638 val_top1=0.2485 val_top5=0.4545 val_class_top1=0.2444 val_concept_acc=0.7278
+epoch 09 train_loss=1.7115 val_loss=4.2134 val_top1=0.2485 val_top5=0.4667 val_class_top1=0.2369 val_concept_acc=0.7207
+epoch 10 train_loss=1.6428 val_loss=4.1559 val_top1=0.2424 val_top5=0.4364 val_class_top1=0.2406 val_concept_acc=0.7215
+epoch 11 train_loss=1.6107 val_loss=4.1787 val_top1=0.2606 val_top5=0.4788 val_class_top1=0.2500 val_concept_acc=0.7259
+epoch 12 train_loss=1.5675 val_loss=4.2371 val_top1=0.2364 val_top5=0.4606 val_class_top1=0.2275 val_concept_acc=0.7289
+epoch 13 train_loss=1.5265 val_loss=4.2919 val_top1=0.2485 val_top5=0.4727 val_class_top1=0.2444 val_concept_acc=0.7220
+epoch 14 train_loss=1.4643 val_loss=4.3674 val_top1=0.2364 val_top5=0.4606 val_class_top1=0.2294 val_concept_acc=0.7325
+epoch 15 train_loss=1.4581 val_loss=4.2483 val_top1=0.2667 val_top5=0.4970 val_class_top1=0.2612 val_concept_acc=0.7264
+epoch 16 train_loss=1.4322 val_loss=4.3286 val_top1=0.2364 val_top5=0.4788 val_class_top1=0.2406 val_concept_acc=0.7275
+epoch 17 train_loss=1.4026 val_loss=4.4231 val_top1=0.2545 val_top5=0.4424 val_class_top1=0.2463 val_concept_acc=0.7273
+epoch 18 train_loss=1.3816 val_loss=4.3751 val_top1=0.2606 val_top5=0.4485 val_class_top1=0.2556 val_concept_acc=0.7284
+epoch 19 train_loss=1.3617 val_loss=4.3636 val_top1=0.2424 val_top5=0.4848 val_class_top1=0.2444 val_concept_acc=0.7253
+epoch 20 train_loss=1.3635 val_loss=4.3971 val_top1=0.2424 val_top5=0.4970 val_class_top1=0.2388 val_concept_acc=0.7369
+epoch 21 train_loss=1.3695 val_loss=4.3644 val_top1=0.2424 val_top5=0.4727 val_class_top1=0.2444 val_concept_acc=0.7339
+epoch 22 train_loss=1.3483 val_loss=4.4090 val_top1=0.2364 val_top5=0.4545 val_class_top1=0.2182 val_concept_acc=0.7267
+early stop at epoch 22 (best val_top1=0.2909 @ 7)
+[rgb_ft_cem_collab] TEST top1=0.2100 top5=0.4200 class_top1=0.2037 concept_acc=0.7682 time=8.7s best_epoch=7
+saved -> /Users/minh/Code/Research/sign_language/wlasl/results/checkpoints/rgb_ft_cem_collab.pt

@@ -1,0 +1,37 @@
+initialized encoder from results/checkpoints/spoter.pt (missing=0)
+[dcr_spoter_collab_new] params=0.58M args={'encoder': 'spoter', 'variant': 'dcr', 'epochs': 40, 'batch_size': 32, 'lr': 0.0005, 'weight_decay': 0.01, 'concept_weight': 1.0, 'seed': 42, 'patience': 12, 'no_augment': False, 'collab': True, 'init_encoder': 'results/checkpoints/spoter.pt', 'name': 'dcr_spoter_collab_new'}
+epoch 01 train_loss=5.1770 val_loss=4.5565 val_top1=0.1030 val_top5=0.3758 val_class_top1=0.1077 val_concept_acc=0.6763
+epoch 02 train_loss=4.1816 val_loss=4.0257 val_top1=0.2242 val_top5=0.5758 val_class_top1=0.2463 val_concept_acc=0.6785
+epoch 03 train_loss=3.6363 val_loss=3.7198 val_top1=0.2788 val_top5=0.6121 val_class_top1=0.3118 val_concept_acc=0.7135
+epoch 04 train_loss=3.2567 val_loss=3.4013 val_top1=0.3273 val_top5=0.7212 val_class_top1=0.3483 val_concept_acc=0.7204
+epoch 05 train_loss=2.9612 val_loss=3.1648 val_top1=0.4000 val_top5=0.7455 val_class_top1=0.4213 val_concept_acc=0.7446
+epoch 06 train_loss=2.6897 val_loss=3.0645 val_top1=0.4182 val_top5=0.7576 val_class_top1=0.4316 val_concept_acc=0.7479
+epoch 07 train_loss=2.5232 val_loss=2.9050 val_top1=0.4182 val_top5=0.7939 val_class_top1=0.4504 val_concept_acc=0.7592
+epoch 08 train_loss=2.3423 val_loss=2.7776 val_top1=0.4788 val_top5=0.8000 val_class_top1=0.4953 val_concept_acc=0.7529
+epoch 09 train_loss=2.2262 val_loss=2.6714 val_top1=0.4970 val_top5=0.8242 val_class_top1=0.5037 val_concept_acc=0.7672
+epoch 10 train_loss=2.1005 val_loss=2.7079 val_top1=0.4303 val_top5=0.8000 val_class_top1=0.4476 val_concept_acc=0.7647
+epoch 11 train_loss=2.0402 val_loss=2.5539 val_top1=0.4848 val_top5=0.8606 val_class_top1=0.4878 val_concept_acc=0.7769
+epoch 12 train_loss=1.9873 val_loss=2.6072 val_top1=0.4909 val_top5=0.8061 val_class_top1=0.5112 val_concept_acc=0.7658
+epoch 13 train_loss=1.9197 val_loss=2.7159 val_top1=0.4485 val_top5=0.7758 val_class_top1=0.4588 val_concept_acc=0.7736
+epoch 14 train_loss=1.8647 val_loss=2.5545 val_top1=0.4606 val_top5=0.8364 val_class_top1=0.4766 val_concept_acc=0.7669
+epoch 15 train_loss=1.8375 val_loss=2.5139 val_top1=0.4970 val_top5=0.8242 val_class_top1=0.5131 val_concept_acc=0.7697
+epoch 16 train_loss=1.7653 val_loss=2.5143 val_top1=0.4909 val_top5=0.8303 val_class_top1=0.5169 val_concept_acc=0.7749
+epoch 17 train_loss=1.7383 val_loss=2.4535 val_top1=0.4788 val_top5=0.8485 val_class_top1=0.5122 val_concept_acc=0.7766
+epoch 18 train_loss=1.7158 val_loss=2.4021 val_top1=0.5091 val_top5=0.8242 val_class_top1=0.5300 val_concept_acc=0.7793
+epoch 19 train_loss=1.6730 val_loss=2.4575 val_top1=0.4909 val_top5=0.8182 val_class_top1=0.5056 val_concept_acc=0.7771
+epoch 20 train_loss=1.6711 val_loss=2.4534 val_top1=0.5394 val_top5=0.8061 val_class_top1=0.5487 val_concept_acc=0.7793
+epoch 21 train_loss=1.6354 val_loss=2.4248 val_top1=0.5333 val_top5=0.8121 val_class_top1=0.5468 val_concept_acc=0.7738
+epoch 22 train_loss=1.6124 val_loss=2.4071 val_top1=0.5273 val_top5=0.8303 val_class_top1=0.5337 val_concept_acc=0.7799
+epoch 23 train_loss=1.5703 val_loss=2.4135 val_top1=0.4970 val_top5=0.8485 val_class_top1=0.5131 val_concept_acc=0.7840
+epoch 24 train_loss=1.5421 val_loss=2.3902 val_top1=0.5152 val_top5=0.8303 val_class_top1=0.5281 val_concept_acc=0.7813
+epoch 25 train_loss=1.5700 val_loss=2.4401 val_top1=0.4970 val_top5=0.8364 val_class_top1=0.5094 val_concept_acc=0.7824
+epoch 26 train_loss=1.5427 val_loss=2.4142 val_top1=0.5152 val_top5=0.8303 val_class_top1=0.5206 val_concept_acc=0.7857
+epoch 27 train_loss=1.5296 val_loss=2.4046 val_top1=0.5273 val_top5=0.8303 val_class_top1=0.5356 val_concept_acc=0.7804
+epoch 28 train_loss=1.5081 val_loss=2.4022 val_top1=0.5091 val_top5=0.8242 val_class_top1=0.5243 val_concept_acc=0.7843
+epoch 29 train_loss=1.5091 val_loss=2.4367 val_top1=0.5091 val_top5=0.8182 val_class_top1=0.5187 val_concept_acc=0.7835
+epoch 30 train_loss=1.4812 val_loss=2.4490 val_top1=0.5152 val_top5=0.8242 val_class_top1=0.5262 val_concept_acc=0.7832
+epoch 31 train_loss=1.4971 val_loss=2.4038 val_top1=0.5091 val_top5=0.8303 val_class_top1=0.5225 val_concept_acc=0.7854
+epoch 32 train_loss=1.4690 val_loss=2.4110 val_top1=0.5091 val_top5=0.8242 val_class_top1=0.5281 val_concept_acc=0.7832
+early stop at epoch 32 (best val_top1=0.5394 @ 20)
+[dcr_spoter_collab_new] TEST top1=0.5700 top5=0.8700 class_top1=0.6042 concept_acc=0.8164 time=15.5s best_epoch=20 alpha=0.4784
+saved -> /Users/minh/Code/Research/sign_language/wlasl/results/checkpoints/dcr_spoter_collab_new.pt

@@ -1,0 +1,35 @@
+initialized encoder from results/checkpoints/spoter.pt (missing=0)
+[cem_spoter_collab] params=0.77M args={'encoder': 'spoter', 'variant': 'cem', 'epochs': 40, 'batch_size': 32, 'lr': 0.0005, 'weight_decay': 0.01, 'concept_weight': 1.0, 'seed': 42, 'patience': 12, 'no_augment': False, 'collab': True, 'init_encoder': 'results/checkpoints/spoter.pt', 'name': 'cem_spoter_collab'}
+epoch 01 train_loss=5.1607 val_loss=4.5599 val_top1=0.1091 val_top5=0.3576 val_class_top1=0.1049 val_concept_acc=0.5744
+epoch 02 train_loss=4.1985 val_loss=3.9757 val_top1=0.2848 val_top5=0.5758 val_class_top1=0.2884 val_concept_acc=0.6377
+epoch 03 train_loss=3.6445 val_loss=3.5898 val_top1=0.3273 val_top5=0.6970 val_class_top1=0.3249 val_concept_acc=0.6689
+epoch 04 train_loss=3.2495 val_loss=3.3170 val_top1=0.3758 val_top5=0.7394 val_class_top1=0.3670 val_concept_acc=0.6777
+epoch 05 train_loss=2.9273 val_loss=3.1297 val_top1=0.3697 val_top5=0.7576 val_class_top1=0.3830 val_concept_acc=0.6906
+epoch 06 train_loss=2.7144 val_loss=2.9702 val_top1=0.4121 val_top5=0.7818 val_class_top1=0.4204 val_concept_acc=0.6893
+epoch 07 train_loss=2.4810 val_loss=2.9160 val_top1=0.4364 val_top5=0.7515 val_class_top1=0.4448 val_concept_acc=0.6906
+epoch 08 train_loss=2.3767 val_loss=2.7040 val_top1=0.4606 val_top5=0.8121 val_class_top1=0.4663 val_concept_acc=0.6956
+epoch 09 train_loss=2.2269 val_loss=2.6311 val_top1=0.4727 val_top5=0.8000 val_class_top1=0.4869 val_concept_acc=0.7006
+epoch 10 train_loss=2.1094 val_loss=2.5505 val_top1=0.4727 val_top5=0.7697 val_class_top1=0.4794 val_concept_acc=0.7025
+epoch 11 train_loss=1.9920 val_loss=2.5118 val_top1=0.4848 val_top5=0.7879 val_class_top1=0.4850 val_concept_acc=0.7022
+epoch 12 train_loss=1.9483 val_loss=2.4883 val_top1=0.4970 val_top5=0.8061 val_class_top1=0.5112 val_concept_acc=0.7074
+epoch 13 train_loss=1.8778 val_loss=2.3781 val_top1=0.4970 val_top5=0.8242 val_class_top1=0.5037 val_concept_acc=0.7096
+epoch 14 train_loss=1.8363 val_loss=2.3802 val_top1=0.4970 val_top5=0.8121 val_class_top1=0.5056 val_concept_acc=0.7096
+epoch 15 train_loss=1.7888 val_loss=2.4765 val_top1=0.4667 val_top5=0.8000 val_class_top1=0.4738 val_concept_acc=0.7091
+epoch 16 train_loss=1.7339 val_loss=2.3428 val_top1=0.5212 val_top5=0.8242 val_class_top1=0.5318 val_concept_acc=0.7080
+epoch 17 train_loss=1.7012 val_loss=2.3618 val_top1=0.5212 val_top5=0.8061 val_class_top1=0.5318 val_concept_acc=0.7132
+epoch 18 train_loss=1.6564 val_loss=2.3758 val_top1=0.5394 val_top5=0.8121 val_class_top1=0.5375 val_concept_acc=0.7096
+epoch 19 train_loss=1.6419 val_loss=2.3199 val_top1=0.5273 val_top5=0.8061 val_class_top1=0.5300 val_concept_acc=0.7118
+epoch 20 train_loss=1.6258 val_loss=2.3205 val_top1=0.4909 val_top5=0.8000 val_class_top1=0.4981 val_concept_acc=0.7069
+epoch 21 train_loss=1.5901 val_loss=2.3168 val_top1=0.5152 val_top5=0.8242 val_class_top1=0.5262 val_concept_acc=0.7165
+epoch 22 train_loss=1.5878 val_loss=2.2374 val_top1=0.5212 val_top5=0.8303 val_class_top1=0.5243 val_concept_acc=0.7121
+epoch 23 train_loss=1.5768 val_loss=2.3278 val_top1=0.5030 val_top5=0.8061 val_class_top1=0.5112 val_concept_acc=0.7149
+epoch 24 train_loss=1.5416 val_loss=2.2628 val_top1=0.5333 val_top5=0.8061 val_class_top1=0.5431 val_concept_acc=0.7127
+epoch 25 train_loss=1.5393 val_loss=2.2795 val_top1=0.5273 val_top5=0.8061 val_class_top1=0.5375 val_concept_acc=0.7168
+epoch 26 train_loss=1.5230 val_loss=2.2408 val_top1=0.5333 val_top5=0.8424 val_class_top1=0.5393 val_concept_acc=0.7160
+epoch 27 train_loss=1.4875 val_loss=2.3402 val_top1=0.5152 val_top5=0.8121 val_class_top1=0.5300 val_concept_acc=0.7154
+epoch 28 train_loss=1.4952 val_loss=2.2946 val_top1=0.5212 val_top5=0.8303 val_class_top1=0.5300 val_concept_acc=0.7160
+epoch 29 train_loss=1.5007 val_loss=2.3024 val_top1=0.5152 val_top5=0.8061 val_class_top1=0.5169 val_concept_acc=0.7171
+epoch 30 train_loss=1.4957 val_loss=2.3045 val_top1=0.5212 val_top5=0.8242 val_class_top1=0.5262 val_concept_acc=0.7174
+early stop at epoch 30 (best val_top1=0.5394 @ 18)
+[cem_spoter_collab] TEST top1=0.5100 top5=0.8600 class_top1=0.5301 concept_acc=0.7195 time=88.2s best_epoch=18 alpha=0.6176
+saved -> /Users/minh/Code/Research/sign_language/wlasl/results/checkpoints/cem_spoter_collab.pt

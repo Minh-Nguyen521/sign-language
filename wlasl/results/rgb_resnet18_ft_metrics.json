@@ -1,0 +1,13 @@
+{
+  "name": "rgb_resnet18_ft",
+  "model": "rgb_resnet18_ft",
+  "params_m": 11.279,
+  "best_epoch": 16,
+  "val_top1": 0.28484848557096537,
+  "test_top1": 0.17,
+  "test_top5": 0.39,
+  "test_class_top1": 0.16435185185185183,
+  "train_n": 748,
+  "val_n": 165,
+  "test_n": 100
+}

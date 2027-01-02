@@ -1,0 +1,23 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1798380298.543469 8696158 gl_context.cc:369] GL version: 2.1 (2.1 Metal - 89.4), renderer: Apple M2
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+W0000 00:00:1798380298.647633 8696273 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1798380298.669246 8696273 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1798380298.673616 8696273 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1798380298.673659 8696276 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1798380298.676101 8696272 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1798380298.691810 8696272 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1798380298.704033 8696273 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1798380298.705380 8696276 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1798380299.276913 8696274 landmark_projection_calculator.cc:186] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+processed ok=100 fail=0 skip=5
+processed ok=200 fail=0 skip=5
+processed ok=300 fail=0 skip=5
+processed ok=400 fail=0 skip=5
+processed ok=500 fail=0 skip=5
+processed ok=600 fail=0 skip=5
+processed ok=700 fail=0 skip=5
+processed ok=800 fail=0 skip=5
+processed ok=900 fail=0 skip=5
+processed ok=1000 fail=0 skip=5
+done ok=1008 fail=0 skip=5 total_available=1013
